@@ -1,0 +1,29 @@
+[gcode_macro G32]
+gcode:
+    BED_MESH_CLEAR
+    {% if printer.homes_axes != "XYZ" %}
+        G28
+        {% endif %}
+     FAST_QGL                                           ;QUAD_GANTRY_LEVEL
+    G28 Z METHOD=PROXIMITY CALIBRATE=0
+    ;G0 Y300
+    ;G0 Z10 F3600
+
+[gcode_macro FAST_QGL]
+gcode:
+    # If QGL is not applied, first run a course calibration
+    {% if printer.quad_gantry_level.applied == False %}
+        QUAD_GANTRY_LEVEL PROBE_SPEED=20 LIFT_SPEED=20
+    {% endif %}
+    FINE_QUAD_GANTRY_LEVEL
+
+[gcode_macro FINE_QUAD_GANTRY_LEVEL]
+gcode:
+    {% if printer.quad_gantry_level.applied == True %}
+        # go for full quality at reduced probing height
+        QUAD_GANTRY_LEVEL HORIZONTAL_MOVE_Z=2.0 PROBE_SPEED=2 LIFT_SPEED=0.3 RETRIES=9 RETRY_TOLERANCE=0.005  # <- set your preferred probing height here!
+         {% else %}
+        # This should never happen, just perform the full calibration using the defaults
+        {action_respond_info("Fine QGL called without calling course QGL first!")}
+        QUAD_GANTRY_LEVEL PROBE_SPEED=20 LIFT_SPEED=20  # default behavior, no speedup
+    {% endif %}
