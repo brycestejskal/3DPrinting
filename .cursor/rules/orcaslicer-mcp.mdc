@@ -1,0 +1,12 @@
+---
+description: Local OrcaSlicer MCP for the running slicer on this PC
+alwaysApply: true
+---
+
+# OrcaSlicer MCP
+
+This project connects to the OrcaSlicer already running on this PC through the `orcaslicer` MCP server in `.cursor/mcp.json`. The server is loopback only (`http://127.0.0.1:13619/mcp`) and is off unless OrcaSlicer was started with MCP enabled.
+
+Use that server for the open project, presets, filament, printer, start G-code, and slicing. Read the live settings from it instead of guessing from older profile files.
+
+The bearer token lives only in `.cursor/mcp.json`, which is gitignored. If a call is rejected, the token or port changed: read `%APPDATA%\OrcaSlicer\mcp\server.json` and update the project MCP config. Do not commit the token.
