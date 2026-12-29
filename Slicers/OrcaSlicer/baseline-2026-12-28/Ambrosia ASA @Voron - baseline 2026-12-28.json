@@ -1,0 +1,119 @@
+{
+	"chamber_temperature": [
+		"35"
+	],
+	"compatible_printers": [
+		"Voron 2.4 250 0.4 nozzle"
+	],
+	"enable_pressure_advance": [
+		"1",
+		"1",
+		"0",
+		"0",
+		"0",
+		"0"
+	],
+	"eng_plate_temp": [
+		"110"
+	],
+	"fan_max_speed": [
+		"40",
+		"20",
+		"80",
+		"80",
+		"80",
+		"80"
+	],
+	"fan_min_speed": [
+		"0",
+		"0",
+		"10",
+		"10",
+		"10",
+		"10"
+	],
+	"filament_density": [
+		"1.08"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow",
+		"Bowden Standard",
+		"Bowden High Flow",
+		"Bowden Extra High Flow"
+	],
+	"filament_flow_ratio": [
+		"nil",
+		"1",
+		"nil",
+		"nil",
+		"nil",
+		"nil"
+	],
+	"filament_settings_id": [
+		"Ambrosia ASA @Voron - baseline 2026-12-28"
+	],
+	"filament_vendor": [
+		"Ambrosia"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"110"
+	],
+	"hot_plate_temp_initial_layer": [
+		"110"
+	],
+	"inherits": "Generic ASA @System",
+	"name": "Ambrosia ASA @Voron - baseline 2026-12-28",
+	"nozzle_temperature": [
+		"240",
+		"240",
+		"240",
+		"240",
+		"240",
+		"240"
+	],
+	"nozzle_temperature_initial_layer": [
+		"240",
+		"240",
+		"240",
+		"240",
+		"240",
+		"240"
+	],
+	"nozzle_temperature_range_high": [
+		"260",
+		"280",
+		"280",
+		"280",
+		"280",
+		"280"
+	],
+	"nozzle_temperature_range_low": [
+		"220",
+		"220",
+		"240",
+		"240",
+		"240",
+		"240"
+	],
+	"overhang_fan_speed": [
+		"20"
+	],
+	"pellet_flow_coefficient": [
+		"0.415752"
+	],
+	"pressure_advance": [
+		"0.045",
+		"0.045",
+		"0.02",
+		"0.02",
+		"0.02",
+		"0.02"
+	],
+	"textured_plate_temp": [
+		"110"
+	],
+	"version": "2.4.0.32"
+}
