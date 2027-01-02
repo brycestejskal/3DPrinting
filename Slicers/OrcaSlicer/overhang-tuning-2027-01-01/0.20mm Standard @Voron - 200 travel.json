@@ -1,0 +1,63 @@
+{
+	"bottom_shell_layers": "5",
+	"brim_type": "no_brim",
+	"exclude_object": "0",
+	"extra_perimeters_on_overhangs": "1",
+	"first_layer_flow_ratio": "0.93",
+	"from": "User",
+	"inherits": "0.20mm Standard @Voron",
+	"initial_layer_infill_speed": [
+		"50"
+	],
+	"inner_wall_speed": [
+		"120"
+	],
+	"name": "0.20mm Standard @Voron - 200 travel",
+	"outer_wall_jerk": [
+		"5"
+	],
+	"outer_wall_speed": [
+		"60"
+	],
+	"overhang_1_4_speed": [
+		"40"
+	],
+	"overhang_2_4_speed": [
+		"25"
+	],
+	"overhang_3_4_speed": [
+		"15"
+	],
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "0.20mm Standard @Voron - 200 travel",
+	"reduce_crossing_wall": "1",
+	"reduce_infill_retraction": "0",
+	"seam_slope_conditional": "1",
+	"seam_slope_inner_walls": "1",
+	"seam_slope_type": "external",
+	"set_other_flow_ratios": "1",
+	"slowdown_for_curled_perimeters": [
+		"1"
+	],
+	"sparse_infill_density": "40%",
+	"sparse_infill_pattern": "triangles",
+	"sparse_infill_speed": [
+		"120"
+	],
+	"staggered_inner_seams": "1",
+	"top_shell_layers": "5",
+	"travel_jerk": [
+		"6"
+	],
+	"travel_speed": [
+		"250"
+	],
+	"version": "2.4.0.4",
+	"wall_loops": "4",
+	"wipe_on_loops": "1"
+}
