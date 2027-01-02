@@ -1,0 +1,19 @@
+ASA baseline, 2027-01-01.
+Printer: Voron 2.4 250 0.4 nozzle - 20260813
+Process: 0.20mm Standard @Voron - 200 travel
+Filament: Ambrosia ASA @Voron-2027-01-01
+Hardware: Revo 60W high-flow 0.4 mm, Galileo 2 / Wristwatch G2, Anthead on StealthChanger shuttle.
+
+Settings:
+- input shaper MZV, X 59.6 Hz / Y 42.4 Hz
+- Klipper pressure advance 0.015 (Orca PA pattern with Ambrosia ASA)
+- Orca filament pressure advance disabled for the High Flow slot used by this printer
+  (the unused Direct Drive Standard slot still has Orca pressure advance enabled)
+- retraction 0.4 mm at 30/30 mm/s
+- z-hop 0.2 mm, wipe on (2 mm)
+- end retract 10 mm via _END_RETRACT_AND_PARK; saved as end_retract and restored at next prime
+- park at back center, X125 Y250
+- nozzle 240 C, first layer 240 C
+- bed 110 C, chamber wait 35 C
+
+Test project: Slicers/OrcaSlicer/tests/Side_A_tine_test.3mf

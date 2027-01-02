@@ -1,0 +1,33 @@
+{
+	"default_nozzle_volume_type": [
+		"High Flow"
+	],
+	"extruder_variant_list": [
+		"Direct Drive Standard,Direct Drive High Flow"
+	],
+	"from": "User",
+	"inherits": "Voron 2.4 250 0.4 nozzle",
+	"machine_start_gcode": "PRINT_START BED_TEMP=[bed_temperature_initial_layer_single] EXTRUDER_TEMP=[nozzle_temperature_initial_layer] Chamber=[chamber_temperature] \n; You can use following code instead if your PRINT_START macro support Chamber and print area bedmesh\n; PRINT_START EXTRUDER=[nozzle_temperature_initial_layer] BED=[bed_temperature_initial_layer_single] Chamber=[chamber_temperature] PRINT_MIN={first_layer_print_min[0]},{first_layer_print_min[1]} PRINT_MAX={first_layer_print_max[0]},{first_layer_print_max[1]}",
+	"name": "Voron 2.4 250 0.4 nozzle - 20260813",
+	"print_host": "192.168.0.21",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Voron 2.4 250 0.4 nozzle - 20260813",
+	"retraction_length": [
+		"0.4"
+	],
+	"version": "2.4.0.2",
+	"wipe_distance": [
+		"2"
+	],
+	"z_hop": [
+		"0.2"
+	],
+	"z_hop_types": [
+		"Normal Lift"
+	]
+}
