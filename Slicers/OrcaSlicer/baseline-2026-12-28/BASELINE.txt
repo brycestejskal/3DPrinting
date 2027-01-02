@@ -1,0 +1,16 @@
+Acceptable ASA baseline, 2026-12-28.
+Source print: retraction_tower_2x_fixed_0_ASA_17m20s.gcode
+Result: little baby whisks, otherwise good. Not a tuning profile.
+
+Printer: Voron 2.4 250 0.4 nozzle - baseline 2026-12-28
+Process: 0.20mm Standard @Voron - baseline 2026-12-28
+Filament: Ambrosia ASA @Voron - baseline 2026-12-28
+
+Printed values:
+- nozzle 240 C, first layer 240 C
+- bed 110 C, chamber wait 35 C
+- retraction 0.8 mm at 30 mm/s
+- z-hop 0.2 mm, wipe 2 mm
+- pressure advance 0.045
+- fan 0-20% on the High Flow slot used by this printer
+- exclude objects off
